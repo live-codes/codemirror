@@ -1,6 +1,6 @@
 {
   "name": "@live-codes/codemirror",
-  "version": "0.4.6",
+  "version": "0.4.7",
   "description": "A custom build of CodeMirror6 for use in LiveCodes",
   "author": "Hatem Hosny",
   "license": "MIT",
@@ -54,6 +54,7 @@
     "codemirror-lang-janet": "0.7.2",
     "codemirror-lang-nim": "0.1.0",
     "codemirror-lang-prolog": "0.1.0",
+    "codemirror-lang-typst": "0.6.0",
     "esbuild": "0.24.2",
     "rainbowbrackets": "2.0.2",
     "typescript": "5.7.3"

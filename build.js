@@ -183,6 +183,9 @@ const build = () => {
       "languages/codemirror-lang-nim.ts",
       "languages/codemirror-lang-v.ts",
       "languages/codemirror-lang-odin.ts",
+      "languages/codemirror-lang-self.ts",
+      "languages/codemirror-lang-io.ts",
+      "languages/codemirror-lang-typst.ts",
     ]
       .map((x) => srcDir + x)
       .reduce(arrToObj, {}),
